@@ -47,18 +47,25 @@
 ## 🚀 Projects
 
 <p align="center">
-  <a href="https://github.com/NycolazSec/tcpcat"><img src="./assets/pin-tcpcat.svg" width="49%" alt="tcpcat" /></a>
-  <a href="https://github.com/NycolazSec/KubePilot-Panel"><img src="./assets/pin-kubepilot-panel.svg" width="49%" alt="KubePilot Panel" /></a>
-  <a href="https://github.com/NycolazSec/tcpcat-action"><img src="./assets/pin-tcpcat-action.svg" width="49%" alt="tcpcat-action" /></a>
-  <a href="https://github.com/NycolazSec/tcpcat-scripts"><img src="./assets/pin-tcpcat-scripts.svg" width="49%" alt="tcpcat-scripts" /></a>
+  <a href="https://github.com/NycolazSec/tcpcat"><img src="./assets/pin-tcpcat.svg" width="48%" alt="tcpcat" /></a>
+  &nbsp;
+  <a href="https://github.com/NycolazSec/KubePilot-Panel"><img src="./assets/pin-kubepilot-panel.svg" width="48%" alt="KubePilot Panel" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/NycolazSec/tcpcat-action"><img src="./assets/pin-tcpcat-action.svg" width="48%" alt="tcpcat-action" /></a>
+  &nbsp;
+  <a href="https://github.com/NycolazSec/tcpcat-scripts"><img src="./assets/pin-tcpcat-scripts.svg" width="48%" alt="tcpcat-scripts" /></a>
 </p>
 
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="./assets/stats.svg" width="49%" alt="GitHub stats" />
-  <img src="./assets/languages.svg" width="49%" alt="Most used languages" />
-  <img src="./assets/streak.svg" width="49%" alt="Contribution streak" />
+  <img src="./assets/stats.svg" width="48%" alt="GitHub stats" />
+  &nbsp;
+  <img src="./assets/languages.svg" width="48%" alt="Most used languages" />
+</p>
+<p align="center">
+  <img src="./assets/streak.svg" width="48%" alt="Contribution streak" />
 </p>
 
 <p align="center">

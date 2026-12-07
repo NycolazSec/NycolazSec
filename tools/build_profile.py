@@ -38,7 +38,7 @@ ICON = "#bf91f3"
 TEXT = "#a9b1d6"
 VALUE = "#38bdae"
 MUTED = "#565f89"
-SANS = "'Segoe UI', Ubuntu, -apple-system, Helvetica, Arial, sans-serif"
+SANS = "'Segoe UI', Ubuntu, -apple-system, system-ui, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
 MONO = "ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace"
 
 
@@ -123,7 +123,7 @@ def typing():
         x0 = round((w - lw) / 2)
         a = i / n
         times = [a, a + 0.4 / n, a + 0.75 / n, a + 0.9 / n]
-        widths = [0, lw, lw, 0]
+        widths = [0, lw + 4, lw + 4, 0]
         if a > 0:
             times, widths = [0.0] + times, [0] + widths
         times, widths = times + [1.0], widths + [0]
@@ -131,7 +131,9 @@ def typing():
         defs.append(f'<clipPath id="c{i}"><rect x="{x0}" y="0" width="0" height="{h}">'
                     f'<animate attributeName="width" values="{";".join(map(str, widths))}" keyTimes="{kt}" '
                     f'dur="{total}s" repeatCount="indefinite"/></rect></clipPath>')
-        body.append(f'<g clip-path="url(#c{i})">' + text(x0, 31, line, size, TITLE, 600, mono=True) + "</g>")
+        body.append(f'<g clip-path="url(#c{i})">'
+                    + text(x0, 31, line, size, TITLE, 600, mono=True,
+                           extra=f' textLength="{lw}" lengthAdjust="spacingAndGlyphs"') + "</g>")
         on = [0, 1, 0] if a > 0 else [1, 0]
         on_t = [0, a, a + 0.9 / n] if a > 0 else [0, 0.9 / n]
         body.append(f'<rect x="{x0}" y="10" width="3" height="26" fill="{ICON}" opacity="0">'
@@ -202,7 +204,7 @@ def stats_card(u):
         y = 62 + i * 25
         body.append(icon(ic, 25, y - 12))
         body.append(text(50, y + 1, f"{label}:", 14, TEXT, 600))
-        body.append(text(250, y + 1, number(val), 14, VALUE, 700))
+        body.append(text(262, y + 1, number(val), 14, VALUE, 700))
     cx, cy, r = 400, 108, 46
     circ = 2 * 3.14159 * r
     body.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{TITLE}" stroke-opacity="0.2" stroke-width="6"/>')
@@ -297,7 +299,7 @@ def wrap(s, width):
 def pin_card(repo):
     w, h = 495, 150
     body = [icon("repo", 25, 22, TEXT), text(48, 35, repo["name"], 18, TITLE, 600)]
-    lines = wrap(repo["description"], 70)
+    lines = wrap(repo["description"], int(440 / (14 * 0.53)))
     if len(lines) > 3:
         lines = lines[:3]
         lines[-1] = lines[-1].rstrip(".,;:") + "…"
